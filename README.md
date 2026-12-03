@@ -47,6 +47,18 @@ You said: I have doubt about this. Better would be: I'm not sure about this.
 Repeat after me: I'm not sure about this.
 ```
 
+If Claude can't tell what you meant, it doesn't guess. It asks about the unclear part only, and you can answer in Portuguese:
+
+```
+❓ Unclear
+
+❌ [the unclear snippet]
+
+What did you mean by this? You can write it in Portuguese.
+```
+
+Then it shows the native version of that part, plus any other corrections, and waits for you to rewrite it.
+
 Portuguese messages get only the English version back. There is no `skip:` by voice.
 
 Once you repeat the snippets naturally, Claude carries out your original request. If you `skip:` 3 times in a row, or 5 times in a session, Claude suggests turning the gate off.
