@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/english_gate.py\"", "timeout": 10 }] }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__plugin_voicemode_voicemode__converse|mcp__voicemode__converse",
+        "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/english_gate.py\"", "timeout": 10 }]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__plugin_voicemode_voicemode__converse|mcp__voicemode__converse",
+        "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/english_gate.py\"", "timeout": 10 }]
+      }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/english_gate.py\"", "timeout": 10 }] }
+    ]
+  }
+}

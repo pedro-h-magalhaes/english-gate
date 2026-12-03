@@ -1,0 +1,12 @@
+{
+  "name": "english-gate",
+  "description": "The English gate plugin for Claude Code",
+  "owner": { "name": "pedro-h-magalhaes" },
+  "plugins": [
+    {
+      "name": "english-gate",
+      "description": "Answers only when your English, written or spoken through voicemode, sounds native.",
+      "source": "./"
+    }
+  ]
+}
