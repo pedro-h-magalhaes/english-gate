@@ -1,6 +1,6 @@
 {
   "name": "english-gate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Answers only when your English, written or spoken through voicemode, sounds native. /en turns it on, /pt turns it off.",
   "author": { "name": "pedro-h-magalhaes" },
   "repository": "https://github.com/pedro-h-magalhaes/english-gate",
